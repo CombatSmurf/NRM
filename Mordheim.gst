@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem name="Mordheim" id="9481a749-7900-614b-1695-bdc2899069c1" authorName="James" battleScribeVersion="2.03" revision="20" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem name="Mordheim" id="9481a749-7900-614b-1695-bdc2899069c1" authorName="James" battleScribeVersion="2.03" revision="21" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="Heroes" id="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" hidden="false"/>
     <categoryEntry name="Henchmen" id="f9b08d8e-4922-78d5-78ad-2047bff52dc8" hidden="false"/>
@@ -63,7 +63,7 @@
         <characteristicType name="Special" id="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Armor" id="94239014-ea28-23eb-4142-f492dc4caf17">
+    <profileType name="Armour" id="94239014-ea28-23eb-4142-f492dc4caf17">
       <characteristicTypes>
         <characteristicType name="Armor Save" id="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
         <characteristicType name="Special" id="ff797ec4-8d7e-cab1-656e-896ae3ed005f"/>

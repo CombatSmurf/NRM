@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="common-data" id="e020-c282-277b-b173" battleScribeVersion="2.03" gameSystemId="9481a749-7900-614b-1695-bdc2899069c1" gameSystemRevision="15" library="true" revision="67" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="common-data" id="e020-c282-277b-b173" battleScribeVersion="2.03" gameSystemId="9481a749-7900-614b-1695-bdc2899069c1" gameSystemRevision="15" library="true" revision="68" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedProfiles>
     <profile name="Human max" id="d9c2-4427-8e2b-586a" hidden="false" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
       <characteristics>
@@ -876,13 +876,13 @@ Warhorses only.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Light Armor" id="3d2a-426a-c350-2a03" collective="false" hidden="false" import="true" page="0" type="upgrade">
+    <selectionEntry name="Light Armour" id="3d2a-426a-c350-2a03" collective="false" hidden="false" import="true" page="0" type="upgrade">
       <costs>
         <cost name="pts" typeId="points" value="20"/>
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Light Armor" id="a2ac-a89e-b243-b760" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Light Armour" id="a2ac-a89e-b243-b760" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f"/>
@@ -3480,13 +3480,13 @@ Additionally, only 1 attack is allowed, no matter the number on the wielder’s 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Light Armor, %" id="7e46-dc45-605f-2af2" collective="false" hidden="false" import="true" page="0" type="upgrade">
+    <selectionEntry name="Light Armour, %" id="7e46-dc45-605f-2af2" collective="false" hidden="false" import="true" page="0" type="upgrade">
       <costs>
         <cost name="pts" typeId="points" value="10"/>
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Light Armor" id="1117-9a04-00e8-ff04" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Light Armour" id="1117-9a04-00e8-ff04" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f"/>
@@ -4455,12 +4455,9 @@ always be hit first.</description>
     </selectionEntry>
     <selectionEntry name="Toughened Leathers, %" id="cc63-88f0-a14c-ee7d" hidden="false" import="true" type="upgrade">
       <costs>
-        <cost name="pts" typeId="points" value="5"/>
+        <cost name="pts" typeId="points" value="2.5"/>
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
-      <modifiers>
-        <modifier field="points" type="multiply" value="0.5"/>
-      </modifiers>
       <profiles>
         <profile name="Toughened Leathers" id="8c29-4d4e-4897-ad14" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
           <characteristics>
@@ -4515,7 +4512,7 @@ Toughened leathers cannot be sold back at the Trading Posts; the stench alone is
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Sea Dragon Cloak" id="0003-850b-ac11-b731" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Sea Dragon Cloak" id="0003-850b-ac11-b731" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+ / 4+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Scales: 5+ armour save in close combat, 4+ armour save against missiles.</characteristic>
@@ -4537,7 +4534,7 @@ Toughened leathers cannot be sold back at the Trading Posts; the stench alone is
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Sea Dragon Cloak" id="7a52-8c80-b74d-0d9d" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Sea Dragon Cloak" id="7a52-8c80-b74d-0d9d" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+ / 4+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Scales: 5+ armour save in close combat, 4+ armour save against missiles.</characteristic>
@@ -4559,7 +4556,7 @@ Toughened leathers cannot be sold back at the Trading Posts; the stench alone is
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Sea Dragon Cloak" id="1186-ac9f-8ced-cfda" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Sea Dragon Cloak" id="1186-ac9f-8ced-cfda" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+ / 5+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Scales: 6+ armour save in close combat, 5+ armour save against missiles.</characteristic>
@@ -4581,7 +4578,7 @@ Toughened leathers cannot be sold back at the Trading Posts; the stench alone is
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Sea Dragon Cloak" id="c23d-c7d1-7c7e-f297" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Sea Dragon Cloak" id="c23d-c7d1-7c7e-f297" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+ / 5+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Scales: 6+ armour save in close combat, 5+ armour save against missiles.</characteristic>
@@ -6367,7 +6364,7 @@ Strength is used for close combat weapons, the bonus applies to all such weapons
         <entryLink name="Buckler" id="1ca4-6469-0b18-b91e" collective="false" hidden="false" import="true" targetId="0871-44c2-f0f0-c27a" type="selectionEntry"/>
         <entryLink name="Heavy Armor" id="8a38-70c6-bd83-db84" collective="false" hidden="false" import="true" targetId="4e34-bbc5-c7ef-6bd6" type="selectionEntry"/>
         <entryLink name="Helmet" id="c8d0-5bb7-3227-c9e9" collective="false" hidden="false" import="true" targetId="d0e5-ca89-5f0d-f5d2" type="selectionEntry"/>
-        <entryLink name="Light Armor" id="0bfd-0a4a-05f7-b45a" collective="false" hidden="false" import="true" targetId="3d2a-426a-c350-2a03" type="selectionEntry"/>
+        <entryLink name="Light Armour" id="0bfd-0a4a-05f7-b45a" collective="false" hidden="false" import="true" targetId="3d2a-426a-c350-2a03" type="selectionEntry"/>
         <entryLink name="Shield" id="913a-ac51-f072-18ec" collective="false" hidden="false" import="true" targetId="74fb-cc90-1361-df26" type="selectionEntry"/>
         <entryLink name="Gromril Armour" id="8f45-62a4-c3ae-cb03" collective="false" hidden="false" import="true" targetId="4c6d-eb92-53a7-a6d3" type="selectionEntry"/>
         <entryLink name="Barding" id="531c-a050-c858-b46d" collective="false" hidden="false" import="true" targetId="98cf-5b49-a433-c337" type="selectionEntry"/>
@@ -7314,7 +7311,7 @@ Warriors without Ride may not use this skill.</description>
       <entryLinks>
         <entryLink name="Shield, %" id="855f-3186-76d3-2da3" hidden="false" import="true" targetId="bb4f-ffbc-f928-c76d" type="selectionEntry"/>
         <entryLink name="Helmet, %" id="f833-5c33-3366-6105" hidden="false" import="true" targetId="c138-9c66-20d9-fc8e" type="selectionEntry"/>
-        <entryLink name="Light Armor, %" id="f63e-cc74-e767-5b15" hidden="false" import="true" targetId="7e46-dc45-605f-2af2" type="selectionEntry"/>
+        <entryLink name="Light Armour, %" id="f63e-cc74-e767-5b15" hidden="false" import="true" targetId="7e46-dc45-605f-2af2" type="selectionEntry"/>
         <entryLink name="Heavy Armour, %" id="48bf-44ed-428a-1c60" hidden="false" import="true" targetId="0fd7-ba59-1775-4a35" type="selectionEntry"/>
         <entryLink name="Buckler, %" id="de1f-f3f7-9e94-a0ae" hidden="false" import="true" targetId="9d7a-b710-1718-fd19" type="selectionEntry"/>
         <entryLink name="Barding, %" id="9581-956c-4677-e83b" hidden="false" import="true" targetId="18cc-7c29-7f0c-f572" type="selectionEntry"/>
